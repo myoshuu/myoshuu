@@ -22,5 +22,7 @@ I am currently focusing on deepening my knowledge of JavaScript/TypeScript and h
 - 🌐 [Spektre](https://ppguksw.cloud/spektre) – Application that support FKIP to evaluate the proccess of Microteaching
 - 🎓 [Online Test](https://ot.ratival.com) – Online Test application with anti-cheat features
 
+[![GitHub Streak](https://streak-stats.demolab.com?user=myoshuu&theme=dark)](https://git.io/streak-stats)
+
 
 <img src="https://github.com/myoshuu/myoshuu/blob/output/snake.svg" alt="Snake animation" />
